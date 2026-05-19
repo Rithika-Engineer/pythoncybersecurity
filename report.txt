@@ -1,0 +1,15 @@
+===== Vulnerability Scanner Report =====
+Target: google.com
+Scan Time: 2026-05-19 15:45:19.873973
+
+Open Port Scan Results:
+Port 80 is OPEN
+Port 443 is OPEN
+
+Security Header Results:
+X-Frame-Options is PRESENT
+Content-Security-Policy is MISSING
+Possible XSS Risk
+Strict-Transport-Security is MISSING
+HTTPS Protection Weak
+Server Information Exposed: gws
